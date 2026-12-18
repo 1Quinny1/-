@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Wright Psychotherapy — a journey of recovery, connection and real change.">
+  <title>Alex Wright | Psychotherapy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <a class="logo" href="#home" aria-label="Alex Wright Psychotherapy">
+      <svg class="logo-symbol" viewBox="0 0 52 62" aria-hidden="true">
+        <path d="M26 2 48 24 26 60 4 24Z"/><path d="M26 2v23l22-1M4 24l22 1 22-1M26 25 14 39l12 21 12-21Z"/>
+      </svg>
+      <span class="logo-type"><b>Alex Wright</b><small>PSYCHOTHERAPY</small></span>
+    </a>
+    <button class="menu-button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#service">Service</a><a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero scenic mountain" id="home-content">
+      <div class="hero-copy">
+        <h1>The journey of recovery begins with a<br class="wide"> heart-felt wish for real change</h1>
+        <p>The pain and shame of addiction has left us feeling<br class="wide"> exhausted, hopeless and alone</p>
+        <a class="cta" href="#contact">Let's try it <span>›</span></a>
+      </div>
+    </section>
+
+    <section class="story story-lake" id="about">
+      <h2 class="opening-copy">Although we don't know the way and the work<br class="wide"> can be scary and challenging, We find courage<br class="wide"> and inner resources we never know existed</h2>
+      <p class="support-copy">Life begins to support us in ways we never<br class="wide"> expected and we begin to feel empowered and<br class="wide"> learn to trust in the process</p>
+    </section>
+
+    <section class="story story-sunset" id="service">
+      <h2 class="sunset-copy">The hopelessness, Shame and Isolation has<br class="wide"> transformed into inner peace, freedom and connection</h2>
+      <p class="pain-copy">In the end, healing through our deepest<br class="wide"> pain give us access to our deepest calling</p>
+    </section>
+
+    <section class="contact-scene" id="contact">
+      <p class="closing-copy">We discover what is essential for us in work and<br class="wide"> relationships we find our authentic selves and can truly<br class="wide"> partner with other in love and life</p>
+      <form class="contact-card">
+        <h2>Contact Us</h2>
+        <label class="sr-only" for="name">Name</label>
+        <input id="name" name="name" placeholder="Name" required>
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Email" required>
+        <label class="sr-only" for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" placeholder="Phone number">
+        <label class="sr-only" for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

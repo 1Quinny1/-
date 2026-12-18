@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#050817;color:#fff;font-family:"DM Sans",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.header{height:58px;position:absolute;z-index:5;top:0;left:0;width:100%;padding:7px 3.2%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,rgba(9,7,27,.42),transparent)}
+.logo{display:flex;align-items:center;gap:6px}
+.logo-symbol{width:28px;height:37px;fill:none;stroke:#9b7cff;stroke-width:3;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(149,102,255,.5))}
+.logo-type b{display:block;font-size:13px;font-weight:600;line-height:1.1}
+.logo-type small{display:block;font-size:5.5px;letter-spacing:.45em;color:#c8b9f6;margin-top:2px}
+.nav{display:flex;align-items:center;gap:24px}
+.nav a{font-size:9px;color:#f2efff}
+.nav a:hover{color:#b99aff}
+.menu-button{display:none}
+.hero,.story,.contact-scene{position:relative;isolation:isolate;background-size:cover;background-position:center;background-repeat:no-repeat}
+.hero:before,.story:before,.contact-scene:before{content:"";position:absolute;inset:0;z-index:-1}
+.mountain{height:260px;background-image:url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=90");background-position:center 48%}
+.mountain:before{background:linear-gradient(90deg,rgba(9,5,24,.28),rgba(7,5,26,.45)),linear-gradient(180deg,rgba(18,7,37,.28) 0%,rgba(2,7,24,.78) 100%)}
+.hero{display:flex;justify-content:flex-end;align-items:flex-start;padding:126px 3.5% 0}
+.hero-copy{width:61%;max-width:520px}
+h1,.story h2,.closing-copy{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;letter-spacing:-.025em}
+.hero h1{font-size:clamp(15px,2.25vw,25px);line-height:1.45;margin:0 0 13px}
+.hero p{font-size:10px;line-height:1.5;color:#e5e0ef;margin:0 0 19px}
+.cta{display:inline-flex;align-items:center;gap:17px;border-radius:10px;padding:8px 14px;background:linear-gradient(105deg,#182cff,#9d12eb);font:11px "Libre Baskerville",Georgia,serif;box-shadow:0 5px 18px rgba(48,28,230,.28)}
+.cta span{font:20px Arial;line-height:12px}
+.story-lake{height:294px;background-image:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=90");background-position:center 52%}
+.story-lake:before{background:linear-gradient(180deg,rgba(3,6,22,.72),rgba(3,7,27,.35) 50%,rgba(3,5,18,.55))}
+.story h2{font-size:clamp(14px,2vw,22px);line-height:1.45;margin:0}
+.opening-copy{position:absolute;top:4px;left:2.4%;max-width:96%}
+.support-copy,.pain-copy{position:absolute;font-size:9px;line-height:1.5;margin:0;color:#f5f0fa}
+.support-copy{right:2.7%;bottom:48px}
+.story-sunset{height:236px;background-image:url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=90");background-position:center 58%}
+.story-sunset:before{background:linear-gradient(180deg,rgba(12,8,29,.75),rgba(9,5,24,.1) 48%,rgba(3,5,20,.68))}
+.sunset-copy{position:absolute;top:5px;left:2%;width:96%;text-align:center;font-size:clamp(13px,1.9vw,20px)!important}
+.pain-copy{left:2.3%;bottom:48px}
+.contact-scene{min-height:324px;padding:34px 9% 14px;background-image:url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=90");background-position:center 50%;display:flex;flex-direction:column;align-items:center}
+.contact-scene:before{background:linear-gradient(180deg,rgba(13,8,34,.68),rgba(26,13,46,.38) 50%,rgba(5,7,20,.6))}
+.closing-copy{text-align:center;font-size:clamp(13px,1.9vw,20px);line-height:1.55;margin:0 auto 25px;max-width:100%}
+.contact-card{width:min(300px,100%);padding:12px 15px 8px;border-radius:12px;background:linear-gradient(115deg,rgba(111,73,159,.58),rgba(164,77,117,.5));border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px);display:flex;flex-direction:column;gap:8px;box-shadow:0 12px 35px rgba(0,0,0,.18)}
+.contact-card h2{text-align:center;font:10px "Libre Baskerville",Georgia,serif;margin:0 0 2px}
+.contact-card input,.contact-card textarea{width:100%;border:1px solid rgba(255,255,255,.06);outline:0;border-radius:18px;background:rgba(31,10,25,.75);color:#fff;padding:7px 11px;font:8px "DM Sans",sans-serif}
+.contact-card input::placeholder,.contact-card textarea::placeholder{color:#e8dce8}
+.contact-card input:focus,.contact-card textarea:focus{border-color:#b99aff;box-shadow:0 0 0 2px rgba(185,154,255,.15)}
+.contact-card textarea{height:48px;resize:vertical;border-radius:11px;padding-top:9px}
+.contact-card button{align-self:center;width:76px;border:0;border-radius:20px;background:#100b18;color:white;padding:7px;font:9px "Libre Baskerville",Georgia,serif;cursor:pointer;margin-top:1px}
+.contact-card button:hover{background:#2b1741}
+.form-message{font-size:8px;text-align:center;margin:0;min-height:8px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:700px){
+ .header{height:76px;padding:10px 5%}.logo-symbol{width:42px;height:53px}.logo-type b{font-size:17px}.logo-type small{font-size:7px}.nav{gap:38px}.nav a{font-size:13px}
+ .mountain{height:min(76vh,650px);min-height:500px}.hero{padding:31vh 7% 0}.hero-copy{width:53%}.hero h1{font-size:clamp(25px,3vw,39px)}.hero p{font-size:15px;margin-bottom:32px}.cta{font-size:15px;padding:12px 21px}
+ .story-lake{height:min(82vh,740px);min-height:550px}.opening-copy{top:4%;left:4%}.support-copy{right:5%;bottom:13%;font-size:14px}
+ .story-sunset{height:min(65vh,600px);min-height:420px}.sunset-copy{top:5%;font-size:clamp(20px,2.2vw,30px)!important}.pain-copy{left:5%;bottom:12%;font-size:13px}
+ .contact-scene{min-height:600px;padding:7vh 5% 35px}.closing-copy{font-size:clamp(22px,2.4vw,32px);margin-bottom:55px}.contact-card{width:min(560px,70%);padding:25px 35px 20px;gap:12px}.contact-card h2{font-size:17px}.contact-card input{padding:12px 16px;font-size:12px}.contact-card textarea{height:90px;font-size:12px}.contact-card button{width:140px;padding:12px;font-size:13px}
+}
+@media(max-width:420px){
+ .hero{padding-top:126px;padding-right:3.5%}.hero-copy{width:62%}.hero h1{font-size:14px}.hero p{font-size:9px}.opening-copy{font-size:13px!important;line-height:1.45!important}.support-copy{font-size:8px;right:2%;bottom:48px}.sunset-copy{font-size:12px!important;line-height:1.45!important}.pain-copy{font-size:8px;bottom:48px}.closing-copy{font-size:12px;line-height:1.5;margin-bottom:23px}.contact-scene{padding-top:34px}
+}
+
+@media(max-width:600px){
+ .menu-button{display:block;border:0;background:transparent;color:#fff;font-size:19px;padding:5px 0 5px 10px}
+ .nav{display:none;position:absolute;top:53px;right:10px;left:10px;padding:14px 16px;background:rgba(12,8,31,.96);border:1px solid rgba(255,255,255,.12);border-radius:10px;flex-direction:column;align-items:flex-start;gap:14px}
+ .nav.is-open{display:flex}.nav a{font-size:12px}
+}
